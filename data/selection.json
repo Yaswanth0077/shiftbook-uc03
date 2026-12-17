@@ -1,0 +1,11 @@
+{
+  "winner": "MLP + GRU",
+  "variants": {
+    "MLP": "",
+    "MLP + notes": "T",
+    "MLP + CNN": "V",
+    "MLP + GRU": "H",
+    "All inputs": "HVT"
+  },
+  "seed": 73
+}
